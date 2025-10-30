@@ -1,0 +1,21 @@
+﻿<UserControl x:Class="WPFExercise1.QuestionCard"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:WPFExercise1"
+             mc:Ignorable="d" 
+             d:DesignHeight="200" d:DesignWidth="500"
+             Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="1">
+	<StackPanel Margin="15 ">
+		<TextBlock x:Name="QuestionCopy"
+                    Text="Your Question Here"
+                    FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+
+		<StackPanel>
+			<RadioButton Content="Option 1" GroupName="q" Margin="0,5"/>
+			<RadioButton Content="Option 2" GroupName="q" Margin="0,5"/>
+			<RadioButton Content="Option 3" GroupName="q" Margin="0,5"/>
+		</StackPanel>
+	</StackPanel>
+</UserControl>
